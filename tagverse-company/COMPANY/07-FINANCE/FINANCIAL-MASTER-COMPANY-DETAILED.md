@@ -1,36 +1,6 @@
 # Financial Master Overview (Working Draft)
 
-**Status:** Working draft; owner verification & source reconciliation required  
-**Source:** `TAGVERSE_Financial_Master_Monthly_Tracker_Nov_2026.xlsx` (Pending registration in `99-RESEARCH/01-SOURCE-REGISTER/SOURCE-REGISTER.md`)  
-**Reporting Period:** Consolidated through November 2026 (covering Nov 2025 – Dec 2026 tracking window)  
-**Currency:** INR (₹) unless explicitly noted (SGD records retained separately without FX conversion)  
-**Access:** Restricted — internal finance & owner review only (do not store bank account numbers, payment-card details, or credentials)  
-**Scope Note:** Per owner instruction, **employee salary paid-to-date and pending payroll details are excluded** from this document.
-
----
-
-## 1. Executive Summary (Known Figures)
-
-> [!IMPORTANT]
-> Figures below reflect reported working entries from the November 2026 workbook. They are **not** audited financials or tax-ready P&L totals until missing invoices, bank balances, and GST records are reconciled.
-
-| Metric | Amount (₹) | Scope & Caveats |
-|---|---|---|
-| **Known Client Invoices (INR)** | ₹8,43,000 | Includes Timber (₹25,000); excludes CleanPro Max + Pro Max and Elephant Productions contract value |
-| **Known Client Collections (INR)** | ₹3,99,000 | Reported collections; includes Money Refunding (₹75,000) whose transaction nature is pending confirmation |
-| **Known Client Receivables (INR)** | ₹4,44,000 | Reported pending amounts; subject to invoice and entity reconciliation |
-| **Office & Equipment Cash Outflow** | ₹4,14,500 | Includes ₹2,00,000 office advance/deposit and ₹25,000 pending AWS; not equal to P&L expense |
-| **Operating Costs (Excl. Office Advance)** | ₹2,14,500 | Includes ₹1,89,500 paid/reported + ₹25,000 AWS pending; includes ₹39,000 AC (asset classification pending) |
-| **AWS Total Recorded** | ₹45,000 | ₹20,000 paid + ₹25,000 pending |
-| **AI / Software Subscriptions (Cumulative)** | ₹19,300 | Claude (5 months: ₹11,500) + Antigravity (4 months: ₹7,800) |
-| **Software Monthly Run-Rate** | ₹4,250 / mo | Assuming Claude (₹2,300/mo) and Antigravity (₹1,950/mo) remain active |
-| **October 2026 New Client Receivable (Timber)** | ₹10,000 | ₹25,000 total invoice; ₹15,000 received; ₹10,000 pending |
-| **Monthly Maintenance** | `[Pending setup]` | Recurring monthly vendor, scope, and amount not yet supplied |
-| **Bank & Cash-in-Hand Balances** | `[Pending data]` | Actual opening/closing bank and cash balances not yet supplied |
-
----
-
-## 2. Client Invoices & Receivables (INR)
+## 1. Client Invoices & Receivables (INR)
 
 Latest figures supplied in `Client Invoice Master`. Cross-reference with `02-CLIENTS/CLIENT-REGISTER.md` before finalizing legal client names.
 
@@ -62,7 +32,7 @@ Latest figures supplied in `Client Invoice Master`. Cross-reference with `02-CLI
 
 ---
 
-## 3. Historical Client Records (Reconciliation Only)
+## 2. Historical Client Records (Reconciliation Only)
 
 > [!NOTE]
 > Retain for reconciliation only. **Do not add** to the latest INR totals above until invoice identity, entity match, and FX rates are confirmed.
@@ -87,16 +57,16 @@ Latest figures supplied in `Client Invoice Master`. Cross-reference with `02-CLI
 
 ---
 
-## 4. Operating Expenses, Deposits & Assets
+## 3. Operating Expenses, Deposits & Assets
 
-### 4.1 Deposits & Potential Capital Assets (Separate from P&L Expense)
+### 3.1 Deposits & Potential Capital Assets (Separate from P&L Expense)
 
 | Category | Item | Period | Amount (₹) | Status | Accounting / Verification Note |
 |---|---|---|---|---|---|
 | Office | Office advance / deposit | Jul 2026 | 2,00,000 | Paid | Asset/deposit; confirm whether refundable or adjustable against future rent |
 | Equipment | Air conditioner | `[Date pending]` | 39,000 | Paid / reported | **Pending:** confirm purchase vs lease/EMI, purchase invoice, date, and depreciation |
 
-### 4.2 Operating Expenses (Reported)
+### 3.2 Operating Expenses (Reported)
 
 | Category | Expense | Period | Amount (₹) | Status | Notes |
 |---|---|---|---|---|---|
@@ -115,7 +85,7 @@ Latest figures supplied in `Client Invoice Master`. Cross-reference with `02-CLI
 | Cleaning | Office cleaning | Jul–Oct 2026 | 8,000 | Paid / reported | ₹2,000/month × 4 months (Jul, Aug, Sep, Oct 2026) |
 | Marketing | Meta advertisements | Historical | 12,000 | Paid / reported | Overall ad estimate also mentioned as ₹20,000–₹25,000; confirm if non-Meta spend exists |
 
-### 4.3 Unsupplied / Excluded Expense Categories
+### 3.3 Unsupplied / Excluded Expense Categories
 
 | Category | Status | Handling Rule |
 |---|---|---|
@@ -128,7 +98,7 @@ Latest figures supplied in `Client Invoice Master`. Cross-reference with `02-CLI
 
 ---
 
-## 5. External Freelancers & Vendors
+## 4. External Freelancers & Vendors
 
 External contractor and vendor payments only (kept separate from internal team records).
 
@@ -141,7 +111,7 @@ External contractor and vendor payments only (kept separate from internal team r
 
 ---
 
-## 6. Recurring Revenue & Active Subscriptions
+## 5. Recurring Revenue & Active Subscriptions
 
 | Name | Type | Rate | Duration | Total (₹) | Status / Notes |
 |---|---|---|---|---|---|
@@ -151,7 +121,7 @@ External contractor and vendor payments only (kept separate from internal team r
 
 ---
 
-## 7. Monthly Financial Summary (Placeholders — Nov 2025 to Dec 2026)
+## 6. Monthly Financial Summary (Placeholders — Nov 2025 to Dec 2026)
 
 The workbook's `Monthly Summary` and `Monthly Transactions` sheets are currently unpopulated (except for Timber's ₹15,000 Nov 2026 collection and ₹10,000 pending receivable). Populate from bank statements, payment gateway logs, and invoices.
 
@@ -164,7 +134,7 @@ The workbook's `Monthly Summary` and `Monthly Transactions` sheets are currently
 
 ---
 
-## 8. Missing Company Financial Data (Action Checklist)
+## 7. Missing Company Financial Data (Action Checklist)
 
 Use these placeholders to track required evidence before treating financial records as complete or tax-ready:
 
@@ -188,7 +158,7 @@ Use these placeholders to track required evidence before treating financial reco
 
 ---
 
-## 9. Governance & Controls
+## 8. Governance & Controls
 
 - Do not combine historical invoice entries with latest figures until duplicate invoice references are reconciled.
 - Keep SGD historical records separate; do not convert into INR totals without a documented FX rate and transaction date.
@@ -198,11 +168,11 @@ Use these placeholders to track required evidence before treating financial reco
 
 ---
 
-## 10. Company-Level Financial Breakdown (Invoices, Receipts & Related Data)
+## 9. Company-Level Financial Breakdown (Invoices, Receipts & Related Data)
 
 This section consolidates every company, client engagement, and external vendor in one place so you can review **all invoices raised, amounts received, pending receivables, historical/SGD records, and any company-related spend or refund notes** at the individual company level.
 
-### 10.1 Client & Engagement Ledger (All Companies)
+### 9.1 Client & Engagement Ledger (All Companies)
 
 | Company / Client | Latest Invoiced (INR) | Received (INR) | Pending (INR) | Historical / SGD / Contract Data | Company-Specific Spend / Refund | Status & Reconciliation Notes |
 |---|---|---|---|---|---|---|
@@ -236,7 +206,7 @@ This section consolidates every company, client engagement, and external vendor 
 | **Praveen-Outsourced Projects (Church, E-commerce, Accounting)** | `[Pending]` | `[Pending]` | `[Pending]` | Listed in `CLIENT-REGISTER.md` | None recorded | End-client names and invoice amounts not supplied yet |
 | **Unidentified Clients (~6–7 clients)** | `[Pending]` | `[Pending]` | `[Pending]` | Noted in `CLIENT-REGISTER.md` | None recorded | Placeholder until client identities and invoices are supplied |
 
-### 10.2 External Vendors, Cloud & Service Providers (Company Outflows)
+### 9.2 External Vendors, Cloud & Service Providers (Company Outflows)
 
 | Vendor / Provider | Category | Total Recorded (INR) | Paid (INR) | Pending (INR) | Period / Notes |
 |---|---|---|---|---|---|
