@@ -1,3 +1,5 @@
 # Technology
 
-Technology and infrastructure inventory. Owner requested that technical facts be sourced from GitHub/technical records. No technical inventory has been asserted in this starter package.
+Technology and infrastructure inventory sourced from GitHub repositories, project technical records, and owner-provided stack notes.
+
+- [TECH-STACK-INVENTORY.md](./TECH-STACK-INVENTORY.md) — Consolidated project and repository tech stack inventory.
